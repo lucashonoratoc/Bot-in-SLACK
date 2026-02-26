@@ -1,4 +1,4 @@
-Since i did not got any credits at GPT I could not testify if it is getting any response from the bot.
+Since i did not got any credits at GPT I could not testify if it is getting any response from the bot. (ERROR 429 - Quota limit)
 
 But the emoji reaction is correctly working
 
